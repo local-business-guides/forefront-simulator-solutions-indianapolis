@@ -23,6 +23,9 @@
 - [Licensed Golf Simulator Installer Indianapolis in Your Home](https://local-business-guides.github.io/forefront-simulator-solutions-indianapolis/licensed-golf-simulator-installer-indianapolis-in/): Searching “Licensed Golf Simulator Installer Indianapolis in”? Plan a golf room around your space in Indianapolis. Call Forefront to discuss your project.
 - [Trusted Golf Simulator Installer Indianapolis in Your Space](https://local-business-guides.github.io/forefront-simulator-solutions-indianapolis/trusted-golf-simulator-installer-indianapolis-in/): Looking for “Trusted Golf Simulator Installer Indianapolis in”? Plan a simulator space for your Indianapolis home or business. Call ForeFront to get started.
 
+## Newsroom
+- [Indianapolis Golf Plans Get a New Forefront Guide for Homeowners and Businesses](https://local-business-guides.github.io/forefront-simulator-solutions-indianapolis/news/2026-12-08-indianapolis-golf-plans-get-a-new-forefront-guide/): Forefront Simulator Solutions Indianapolis has published a golf simulator planning guide, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-08)
+
 ## Pages
 - [Golf Simulator Installer in Indianapolis, Indiana](https://local-business-guides.github.io/forefront-simulator-solutions-indianapolis/): Plan a custom indoor golf space for practice and entertainment in Indianapolis, with design and installation shaped around your room. Call +1317-751-9662.
 - [About Forefront Simulator Solutions](https://local-business-guides.github.io/forefront-simulator-solutions-indianapolis/about/): About Forefront Simulator Solutions Indianapolis, Indianapolis.
@@ -30,4 +33,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/forefront-simulator-solutions-indianapolis/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/forefront-simulator-solutions-indianapolis/news/rss.xml)
 - [Main resource site](https://forefront-simulator-solutions-indianapolis.localbusinesses1.chatgpt.site)
